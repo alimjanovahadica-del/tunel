@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <title>KIBER TUNNEL 3D — Kosmik Tunnel Poygasi</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div id="game-container"></div>
+
+  <div id="hud">
+    <div class="hud-top">
+      <div class="stat-box">
+        <span class="label">BALL</span>
+        <span id="score-val" class="value cyan">0</span>
+      </div>
+      <div class="stat-box">
+        <span class="label">REKORD</span>
+        <span id="best-val" class="value gold">0</span>
+      </div>
+      <div class="stat-box">
+        <span class="label">QALQON</span>
+        <div class="shield-bar-wrap">
+          <div id="shield-bar" class="shield-bar"></div>
+        </div>
+      </div>
+      <button id="sound-btn" class="icon-btn" title="Ovozni yoqish/o'chirish" aria-label="Ovoz">
+        🔊
+      </button>
+    </div>
+
+    <div id="turbo-indicator" class="turbo-banner hidden">⚡ TURBO REJIM FAOL!</div>
+  </div>
+
+  <div id="overlay" class="overlay">
+    <div class="card">
+      <div class="badge">THREE.JS • WEB AUDIO • 3D ARCADE</div>
+      <h1>KIBER TUNNEL <span class="accent">3D</span></h1>
+      <p class="subtitle">
+        Neon kosmik tunnel bo'ylab yuqori tezlikda uching, aylanuvchi lazer to'siqlardan qoching va energiya sferalarini yig'ing!
+      </p>
+
+      <div class="guide-grid">
+        <div class="guide-item">
+          <span class="key">WASD / ← ↑ ↓ →</span>
+          <span>Kompyuterda boshqaruv</span>
+        </div>
+        <div class="guide-item">
+          <span class="key">SURISH (SWIPE)</span>
+          <span>Telefon va planshetda</span>
+        </div>
+        <div class="guide-item">
+          <span class="key gold">OLTIN SFERA</span>
+          <span>+150 ball va Turbo</span>
+        </div>
+        <div class="guide-item">
+          <span class="key green">YASHIL MODUL</span>
+          <span>Qalqonni tiklaydi</span>
+        </div>
+      </div>
+
+      <div id="gameover-summary" class="gameover-summary hidden">
+        <div>Yakuniy ball: <strong id="final-score">0</strong></div>
+        <div>Eng yuqori rekord: <strong id="final-best">0</strong></div>
+      </div>
+
+      <button id="start-btn" class="primary-btn">O'YINNI BOSHLASH</button>
+    </div>
+  </div>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+  <script src="game.js"></script>
+</body>
+</html>
